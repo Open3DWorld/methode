@@ -16,9 +16,15 @@ How to recreate a piece of France in 3D with public data, Three.js and an AI age
 | ![Antigone district from above](docs/img/antigone.jpg) | ![Old town at dusk](docs/img/nuit.jpg) |
 | ![Peyrou water tower, street level](docs/img/peyrou-rue.jpg) | ![Peyrou and the aqueduct from above](docs/img/peyrou.jpg) |
 
+## Every level is illustrated
+
+![From aerial photo to roadway and sidewalk](docs/img/streets-steps.jpg)
+
+How streets, buildings, trees and vehicles are identified, with the rules, the numbers and the failures. Each skill page has its figures.
+
 ## Getting started
 
-1. Clone this repository.
+1. Clone this repository, then run `npm install` and `pip install -r requirements.txt`.
 2. Give your agent (Claude Code, Codex or another) the `skills/` folder.
 3. Tell it: "Read skills/00-method, then do level 1 for my town."
 

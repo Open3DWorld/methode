@@ -77,7 +77,7 @@ for (const f of load('equipement_de_transport')) {
   if (f.properties.nature !== 'Parking') continue;
   for (const p of polys(f.geometry)) { fillRings(p, (i) => { cls[i] = C.PARKING; }); count('parking'); }
 }
-for (const f of load('surface_hydrographique')) for (const p of polys(f.geometry)) { fillRings(p, (i) => { cls[i] = C.WATER; }); count('eau'); }
+for (const f of load('surface_hydrographique')) for (const p of polys(f.geometry)) { fillRings(p, (i) => { cls[i] = C.WATER; }); count('water'); }
 
 const DEFAULT_W = { 'Route à 1 chaussée': 5, 'Route à 2 chaussées': 7, 'Rond-point': 6, 'Route empierrée': 3, 'Chemin': 2.5, 'Sentier': 1.6, 'Escalier': 1.8 };
 const roads = load('troncon_de_route').sort((a, b) => Number(b.properties.importance) - Number(a.properties.importance));
@@ -101,7 +101,7 @@ for (const f of load('troncon_de_voie_ferree')) {
 }
 for (const f of load('construction_surfacique')) {
   if (f.properties.nature !== 'Pont') continue;
-  for (const p of polys(f.geometry)) { fillRings(p, (i) => { cls[i] = C.BRIDGE; }); count('pont'); }
+  for (const p of polys(f.geometry)) { fillRings(p, (i) => { cls[i] = C.BRIDGE; }); count('bridge'); }
 }
 const blds = [];
 const feats = load('batiment');

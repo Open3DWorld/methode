@@ -17,9 +17,15 @@ Le guide, les skills et les outils viennent de la construction de Montpellier : 
 | ![Quartier Antigone vu du ciel](docs/img/antigone.jpg) | ![La vieille ville à la tombée de la nuit](docs/img/nuit.jpg) |
 | ![Château d'eau du Peyrou](docs/img/peyrou-rue.jpg) | ![Le Peyrou et l'aqueduc vus du ciel](docs/img/peyrou.jpg) |
 
+## Chaque niveau est illustré
+
+![De la photo aérienne à la chaussée et au trottoir](docs/img/streets-steps.jpg)
+
+Comment les rues, les bâtiments, les arbres et les véhicules sont identifiés, avec les règles, les chiffres et les ratés. Chaque page a ses figures.
+
 ## Commencer
 
-1. Cloner ce dépôt.
+1. Cloner ce dépôt, puis lancer `npm install` et `pip install -r requirements.txt`.
 2. Donner à son agent (Claude Code, Codex, ou autre) le dossier `skills/`.
 3. Lui dire : « Lis skills/00-method, puis fais le niveau 1 pour ma commune. »
 

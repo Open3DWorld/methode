@@ -1,12 +1,14 @@
 ---
-name: methode-ville-3d
+name: 3d-city-method
 description: "À lire avant tout chantier 3D avec un agent : brief, références, boucle de contrôle, critères d'arrêt."
 ---
 🇫🇷 Français · [🇬🇧 English](SKILL.md)
 
-# Travailler avec un agent
+# Niveau 0 · Travailler avec un agent
 
-Un brief d'une phrase donne un premier jet. Un brief avec une « définition de terminé » donne un résultat qui tient.
+![La boucle qui marche avec un agent (schéma en anglais) ](../../docs/img/method-loop.jpg)
+
+Un brief d'une phrase donne un premier jet. Un brief avec une « définition de terminé » donne un résultat qui tient. Cette page est la méthode de travail derrière tous les autres niveaux.
 
 ## Le brief
 ~~~
@@ -18,13 +20,31 @@ TERMINÉ QUAND : zéro erreur de page, captures regardées (ensemble, oblique, r
                 relecture par un agent qui n'a pas écrit le code, mesures avant/après.
 ~~~
 
+## Réunir les références
+| Besoin | Où nous avons cherché |
+|---|---|
+| Façades, devantures | photos de rue (Panoramax), Wikimedia Commons, nos photos |
+| Forme des toits, plan | photo aérienne et LiDAR |
+| Hauteurs | LiDAR : modèle de surface moins modèle de terrain |
+| Structures complexes | descriptions publiées par les architectes, vérifiées une à une |
+
+Avant de modéliser, confirmer sur la vue aérienne **quel bâtiment** est le bon : les coordonnées d'un lieu tombent souvent sur le voisin.
+
 ## La boucle
 1. Chercher si ça existe déjà (projet, module, dépôt open source) avant de coder.
-2. Réunir les références, puis **un seul** changement à la fois, sur une copie.
-3. Regarder les captures. Un agent qui code la 3D sans regarder livre des défauts évidents.
-4. Faire juger par un agent neuf, en lecture seule. Trois tours au plus.
-5. Noter la méthode retenue ET les ratés dans un registre, pour ne pas les repayer.
+2. Un changement à la fois, sur une copie.
+3. Regarder les captures.
+4. Les faire juger par un agent neuf, en lecture seule. Trois tours au plus.
+5. Noter ce qui a marché ET ce qui a raté, pour ne pas le repayer.
+
+## Un exemple réel
+Une plaque crème est apparue au sol d'une rue étroite. Première hypothèse : un défaut du rendu logiciel. Elle était fausse : en masquant les couches du sol une à une, on a trouvé une nappe de peinture routière de 40 m² posée sur le pavage. **Une hypothèse n'est pas une cause.**
 
 ## À refuser
 - « C'est fait » sans capture ni mesure.
-- Une hypothèse présentée comme une cause : on a cherché un défaut de rendu logiciel pendant que la vraie cause était une couche de peinture posée sur le pavage. On l'a trouvée en masquant les couches une à une.
+- Un chiffre sans dire comment il a été mesuré.
+
+---
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+
+[Tous les niveaux](../../README.fr.md) · [01-map →](../01-map/SKILL.fr.md)

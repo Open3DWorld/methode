@@ -12,7 +12,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 const [DATA, TRAM, OUT] = process.argv.slice(2);
 const meta = JSON.parse(fs.readFileSync(path.join(DATA, 'meta.json'), 'utf8'));
-const { e0, n1, cell, cols, rows } = meta, [OE, ON] = (process.env.ORIGIN || '771675,6279175').split(',').map(Number), ZREF = 0;
+const { e0, n1, cell, cols, rows } = meta, [OE, ON] = (process.env.ORIGIN || meta.e0 + ',' + meta.n0).split(',').map(Number), ZREF = 0;
 const WIN = meta.window, X0 = WIN.eMin - OE, X1 = WIN.eMax - OE, Y0 = WIN.nMin - ON, Y1 = WIN.nMax - ON;
 const CH = 512, NX = Math.ceil((X1 - X0) / CH), NY = Math.ceil((Y1 - Y0) / CH), STEP = 4;
 fs.mkdirSync(path.join(OUT, 'ground'), { recursive: true });

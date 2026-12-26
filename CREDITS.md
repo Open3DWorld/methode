@@ -5,6 +5,7 @@
 ## Data
 - IGN (LiDAR HD, BD TOPO, BD ORTHO, PCRS imagery): Licence Ouverte 2.0.
 - OpenStreetMap: ODbL.
+- Montpellier Méditerranée Métropole (vector street plan, open data) and TaM (live positions): ODbL.
 - Wikimedia Commons, Panoramax: each image has its own licence.
 
 ## Tools and libraries

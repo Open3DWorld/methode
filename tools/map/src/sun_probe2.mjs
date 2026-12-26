@@ -1,7 +1,7 @@
 // Sun estimation from the orthophoto, version 2: FULL sweep of azimuth (0-360°, 5° step) and elevation (20-85°, 5° step),
 // then local refinement. Criterion = separation (Cohen's d) between the luminance of orthophoto pixels in computed shadow and lit,
 // on "ordinary" ground (roadway, ground, square, parking, excluding vehicles), restricted to cells that can be in shadow.
-// Usage: node sun_probe2.mjs dataDir [--out sun2.json] [--only i,j] [--heat]    (--heat: prints the azimuth x elevation map of the tile)
+// Usage: node sun_probe2.mjs dataDir [--out path] [--only i,j] [--heat]    (--heat: prints the azimuth x elevation map of the tile)
 import fs from 'node:fs';
 import path from 'node:path';
 import { openGrid, lum } from './win.mjs';

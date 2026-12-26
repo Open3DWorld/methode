@@ -15,13 +15,16 @@ FLAT = {int(v) for v in os.environ.get('FLAT', '').split(',') if v}   # "box" bu
 name, ores, ids = sys.argv[1], float(sys.argv[2]), set(map(int, sys.argv[3:]))
 import os
 D = os.environ.get('DATA_DIR', 'data') + '/'
-OE, ON = (int(v) for v in os.environ.get('ORIGIN', '771675,6279175').split(','))
+OE, ON = (int(v) for v in os.environ.get('ORIGIN', '0,0').split(','))
 COLS, ROWS, E0, N1 = (int(v) for v in os.environ.get('GRID', '14000,8000,768000,6281000').split(','))
 CELL = 0.5
 if os.path.exists(D + 'meta.json'):
     import json as _j
     _m = _j.load(open(D + 'meta.json'))
     COLS, ROWS, E0, N1 = _m['cols'], _m['rows'], _m['e0'], _m['n1']
+    if 'ORIGIN' not in os.environ:
+        OE, ON = int(_m['e0']), int(_m['n0'])   # same default origin as prep3d.mjs
+        os.environ['ORIGIN'] = f'{OE},{ON}'
 cols, rows, e0, n1, cell = COLS, ROWS, E0, N1, CELL
 dsm = np.memmap(D + 'dsm.f32', dtype=np.float32, mode='r', shape=(rows, cols)); dtm = np.memmap(D + 'dtm.f32', dtype=np.float32, mode='r', shape=(rows, cols))
 out = f'research/mass/{name}'; os.makedirs(out, exist_ok=True)
