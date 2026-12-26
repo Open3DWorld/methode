@@ -1,0 +1,16 @@
+{
+  "id": "nimes-v2",
+  "label": "Nîmes — Arènes · Maison Carrée · Jardins de la Fontaine · gare",
+  "sw": [4.335, 43.816],
+  "ne": [4.390, 43.848],
+  "roundM": 50,
+  "marginM": 150,
+  "cell": 0.5,
+  "tileM": 1000,
+  "layers": [
+    "batiment", "troncon_de_route", "troncon_de_voie_ferree", "surface_hydrographique",
+    "zone_de_vegetation", "terrain_de_sport", "cimetiere", "construction_surfacique",
+    "construction_lineaire", "construction_ponctuelle", "equipement_de_transport",
+    "parc_ou_reserve", "detail_hydrographique", "reservoir"
+  ]
+}
