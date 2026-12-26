@@ -20,7 +20,7 @@ How to recreate a piece of France in 3D with public data, Three.js and an AI age
 
 1. Clone this repository.
 2. Give your agent (Claude Code, Codex or another) the `skills/` folder.
-3. Tell it: "Read skills/00-methode, then do level 1 for my town."
+3. Tell it: "Read skills/00-method, then do level 1 for my town."
 
 **The fastest way to see your town:** `node outils/demarrer.mjs <INSEE code>` in the [openworldfrance](https://github.com/Open3DWorld/openworldfrance) repository (IGN terrain and buildings, non-commercial licence).
 
@@ -28,19 +28,19 @@ How to recreate a piece of France in 3D with public data, Three.js and an AI age
 
 | Level | Result | Skill |
 |---|---|---|
-| 0 | Work with an agent without being fooled | [00-methode](skills/00-methode/SKILL.md) |
-| 1 | Terrain, buildings, measured colours | [01-carte](skills/01-carte/SKILL.md) |
+| 0 | Work with an agent without being fooled | [00-method](skills/00-method/SKILL.md) |
+| 1 | Terrain, buildings, measured colours | [01-map](skills/01-map/SKILL.md) |
 | 2 | Volumes faithful to LiDAR | [02-volumes](skills/02-volumes/SKILL.md) |
 | 3 | Façades and stone | [03-facades](skills/03-facades/SKILL.md) |
-| 4 | Ground, streets, walls, stairs | [04-sols](skills/04-sols/SKILL.md) |
-| 5 | Light, night, seasons | [05-lumiere](skills/05-lumiere/SKILL.md) |
-| 6 | Water, rain, shaders | [06-eau-shaders](skills/06-eau-shaders/SKILL.md) |
-| 7 | Trees and 3D objects | [07-modeles](skills/07-modeles/SKILL.md) |
-| 8 | Walking inside: collisions and footsteps | [08-deplacement](skills/08-deplacement/SKILL.md) |
-| 9 | Interface and sound | [09-interface-son](skills/09-interface-son/SKILL.md) |
+| 4 | Ground, streets, walls, stairs | [04-ground](skills/04-ground/SKILL.md) |
+| 5 | Light, night, seasons | [05-light](skills/05-light/SKILL.md) |
+| 6 | Water, rain, shaders | [06-water-shaders](skills/06-water-shaders/SKILL.md) |
+| 7 | Trees and 3D objects | [07-models](skills/07-models/SKILL.md) |
+| 8 | Walking inside: collisions and footsteps | [08-movement](skills/08-movement/SKILL.md) |
+| 9 | Interface and sound | [09-interface-sound](skills/09-interface-sound/SKILL.md) |
 | 10 | Staying smooth | [10-performance](skills/10-performance/SKILL.md) |
-| 11 | Proving it is faithful | [11-controle](skills/11-controle/SKILL.md) |
-| 12 | Bringing the city to life with live data | [12-donnees-en-direct](skills/12-donnees-en-direct/SKILL.md) |
+| 11 | Proving it is faithful | [11-audit](skills/11-audit/SKILL.md) |
+| 12 | Bringing the city to life with live data | [12-live-data](skills/12-live-data/SKILL.md) |
 
 ## What this repository is, and is not
 
@@ -48,7 +48,7 @@ How to recreate a piece of France in 3D with public data, Three.js and an AI age
 - It contains neither the Montpellier map, nor its monuments, nor our reference photos.
 - It does not ship a ready-made 3D viewer: your agent writes it with Three.js.
 - The full chain has **not yet been replayed from scratch on another town**. Feedback is welcome.
-- Code comments and tool messages are currently in French.
+- Code comments, tool messages and file names are in English; some variable and function names remain in French.
 
 ## The standard
 

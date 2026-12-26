@@ -21,7 +21,7 @@ Le guide, les skills et les outils viennent de la construction de Montpellier : 
 
 1. Cloner ce dépôt.
 2. Donner à son agent (Claude Code, Codex, ou autre) le dossier `skills/`.
-3. Lui dire : « Lis skills/00-methode, puis fais le niveau 1 pour ma commune. »
+3. Lui dire : « Lis skills/00-method, puis fais le niveau 1 pour ma commune. »
 
 **Le plus rapide pour voir sa commune :** `node outils/demarrer.mjs <code INSEE>` dans le dépôt [openworldfrance](https://github.com/Open3DWorld/openworldfrance) (terrain et bâtiments IGN, licence non commerciale).
 
@@ -29,19 +29,19 @@ Le guide, les skills et les outils viennent de la construction de Montpellier : 
 
 | Niveau | Résultat | Skill |
 |---|---|---|
-| 0 | Travailler avec un agent sans se faire balader | [00-methode](skills/00-methode/SKILL.fr.md) |
-| 1 | Relief, bâtiments, couleurs mesurées | [01-carte](skills/01-carte/SKILL.fr.md) |
+| 0 | Travailler avec un agent sans se faire balader | [00-method](skills/00-method/SKILL.fr.md) |
+| 1 | Relief, bâtiments, couleurs mesurées | [01-map](skills/01-map/SKILL.fr.md) |
 | 2 | Volumes fidèles au LiDAR | [02-volumes](skills/02-volumes/SKILL.fr.md) |
 | 3 | Façades et pierre | [03-facades](skills/03-facades/SKILL.fr.md) |
-| 4 | Sols, rues, murs, escaliers | [04-sols](skills/04-sols/SKILL.fr.md) |
-| 5 | Lumière, nuit, saisons | [05-lumiere](skills/05-lumiere/SKILL.fr.md) |
-| 6 | Eau, pluie, shaders | [06-eau-shaders](skills/06-eau-shaders/SKILL.fr.md) |
-| 7 | Arbres et objets 3D | [07-modeles](skills/07-modeles/SKILL.fr.md) |
-| 8 | Marcher dedans : collisions et pas | [08-deplacement](skills/08-deplacement/SKILL.fr.md) |
-| 9 | Interface et son | [09-interface-son](skills/09-interface-son/SKILL.fr.md) |
+| 4 | Sols, rues, murs, escaliers | [04-ground](skills/04-ground/SKILL.fr.md) |
+| 5 | Lumière, nuit, saisons | [05-light](skills/05-light/SKILL.fr.md) |
+| 6 | Eau, pluie, shaders | [06-water-shaders](skills/06-water-shaders/SKILL.fr.md) |
+| 7 | Arbres et objets 3D | [07-models](skills/07-models/SKILL.fr.md) |
+| 8 | Marcher dedans : collisions et pas | [08-movement](skills/08-movement/SKILL.fr.md) |
+| 9 | Interface et son | [09-interface-sound](skills/09-interface-sound/SKILL.fr.md) |
 | 10 | Rester fluide | [10-performance](skills/10-performance/SKILL.fr.md) |
-| 11 | Prouver que c'est fidèle | [11-controle](skills/11-controle/SKILL.fr.md) |
-| 12 | Faire vivre la ville en direct | [12-donnees-en-direct](skills/12-donnees-en-direct/SKILL.fr.md) |
+| 11 | Prouver que c'est fidèle | [11-audit](skills/11-audit/SKILL.fr.md) |
+| 12 | Faire vivre la ville en direct | [12-live-data](skills/12-live-data/SKILL.fr.md) |
 
 ## Ce que ce dépôt est, et n'est pas
 

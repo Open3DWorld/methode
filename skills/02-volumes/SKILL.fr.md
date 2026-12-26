@@ -7,10 +7,10 @@ description: "Gros bâtiments, toits et structures complexes fidèles au LiDAR s
 # Les volumes justes
 
 ~~~
-python outils/volumes/lidar_mass.py NOM 0.25 id_batiment …
-node outils/volumes/mass_simplify.mjs NOM 0.15
+python tools/volumes/lidar_mass.py NOM 0.25 id_batiment …
+node tools/volumes/mass_simplify.mjs NOM 0.15
 ~~~
-`DATA_DIR` et `ORIGINE` désignent vos données. `FLAT=id,id` force un toit plat. La photo du toit utilise la couche IGN de `COUCHE` (`PCRS34` = Hérault ; ailleurs `ORTHOIMAGERY.ORTHOPHOTOS`).
+`DATA_DIR` et `ORIGIN` désignent vos données. `FLAT=id,id` force un toit plat. La photo du toit utilise la couche IGN de `LAYER` (`PCRS34` = Hérault ; ailleurs `ORTHOIMAGERY.ORTHOPHOTOS`).
 
 ## La règle d'or : régulariser
 Recopier le relevé donne des bords en escalier, des dalles coupées et des zigzags.

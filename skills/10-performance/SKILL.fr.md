@@ -8,9 +8,9 @@ description: "Fusion, instances, préchauffage et mesure des saccades."
 
 Chez nous la limite était le plus souvent le nombre d'appels de dessin, pas la taille de l'écran.
 
-- Fusionner le fixe par matériau : `bakeStatic` (`outils/rendu/fusion-statique.js`).
+- Fusionner le fixe par matériau : `bakeStatic` (`tools/rendering/static-merge.js`).
 - Instancier les répétitions. Ombre portée seulement pour les vrais volumes.
-- Préchauffer autour du marcheur (`outils/rendu/prechauffe.js`) : sans cela, textures et shaders partent dans la première image qui les voit et elle se fige.
+- Préchauffer autour du marcheur (`tools/rendering/warmup.js`) : sans cela, textures et shaders partent dans la première image qui les voit et elle se fige.
 - Étaler les envois à la carte graphique ; réutiliser les tableaux pour éviter les pauses du ramasse-miettes.
 
 ## Mesurer juste

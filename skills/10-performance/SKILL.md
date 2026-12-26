@@ -8,9 +8,9 @@ description: "Merging, instancing, warm-up and measuring stutters."
 
 For us the limit was mostly the number of draw calls, not the screen size.
 
-- Merge static geometry by material: `bakeStatic` (`outils/rendu/fusion-statique.js`).
+- Merge static geometry by material: `bakeStatic` (`tools/rendering/static-merge.js`).
 - Instance repetitions. Cast shadows only for real volumes.
-- Warm up around the walker (`outils/rendu/prechauffe.js`): otherwise textures and shaders all go in the first frame that sees them, and it freezes.
+- Warm up around the walker (`tools/rendering/warmup.js`): otherwise textures and shaders all go in the first frame that sees them, and it freezes.
 - Spread uploads to the graphics card; reuse arrays to avoid garbage collection pauses.
 
 ## Measure correctly

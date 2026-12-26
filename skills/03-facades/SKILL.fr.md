@@ -8,8 +8,8 @@ description: "Façades en relief (pilastres, corniches, frontons, arcs, fenêtre
 
 Notre premier essai, des façades peintes à plat, n'était « pas ouf ». Ce qui a changé le résultat : de vrais volumes posés devant le mur mesuré, qui accrochent la lumière.
 
-- `outils/facades/relief.js` : `box`, `pilaster`, `cornice`, `modillions`, `fronton`, `archFrame`, `fenetre`, `oculus`, `niche`, `balustrade`.
-- `outils/facades/kit.js` : `frontGroup` (repère local d'un mur), `facadeDecal`, `pediment`, `belfry`.
+- `tools/facades/relief.js` : `box`, `pilaster`, `cornice`, `modillions`, `fronton`, `archFrame`, `fenetre`, `oculus`, `niche`, `balustrade`.
+- `tools/facades/kit.js` : `frontGroup` (repère local d'un mur), `facadeDecal`, `pediment`, `belfry`.
 
 ## Méthode
 1. Références : photos de rue (Panoramax), Wikimedia Commons, vos propres photos.

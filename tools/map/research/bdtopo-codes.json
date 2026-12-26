@@ -1,0 +1,361 @@
+{
+ "_about": "BD TOPO building material codes (walls and roofs), from the IGN WFS schema (BDTOPO_V3:batiment). Labels are the original French values used by the data.",
+ "materiaux_des_murs": {
+  "(null)": {
+   "label": "(null): no value, building not matched in land records"
+  },
+  "10": {
+   "label": "PIERRE"
+  },
+  "00": {
+   "label": "INDETERMINE"
+  },
+  "50": {
+   "label": "AGGLOMERE"
+  },
+  "(vide)": {
+   "label": "(empty): matched in land records, no material given"
+  },
+  "20": {
+   "label": "MEULIERE"
+  },
+  "40": {
+   "label": "BRIQUES"
+  },
+  "30": {
+   "label": "BETON"
+  },
+  "05": {
+   "label": "AGGLOMERE"
+  },
+  "01": {
+   "label": "PIERRE"
+  },
+  "15": {
+   "label": "AGGLOMERE - PIERRE"
+  },
+  "12": {
+   "label": "MEULIERE - PIERRE"
+  },
+  "35": {
+   "label": "AGGLOMERE - BETON"
+  },
+  "14": {
+   "label": "BRIQUES - PIERRE"
+  },
+  "34": {
+   "label": "BETON - BRIQUES"
+  },
+  "13": {
+   "label": "BETON - PIERRE"
+  },
+  "90": {
+   "label": "AUTRES"
+  },
+  "03": {
+   "label": "BETON"
+  },
+  "45": {
+   "label": "AGGLOMERE - BRIQUES"
+  },
+  "02": {
+   "label": "MEULIERE"
+  },
+  "04": {
+   "label": "BRIQUES"
+  },
+  "24": {
+   "label": "BRIQUES - MEULIERE"
+  },
+  "23": {
+   "label": "BETON - MEULIERE"
+  },
+  "25": {
+   "label": "AGGLOMERE - MEULIERE"
+  },
+  "09": {
+   "label": "AUTRES"
+  },
+  "19": {
+   "label": "PIERRE - AUTRES"
+  },
+  "59": {
+   "label": "AGGLOMERE - AUTRES"
+  },
+  "54": {
+   "label": "AGGLOMERE - BRIQUES"
+  },
+  "16": {
+   "label": "BOIS - PIERRE"
+  },
+  "56": {
+   "label": "AGGLOMERE - BOIS"
+  },
+  "39": {
+   "label": "BETON - AUTRES"
+  },
+  "36": {
+   "label": "BETON - BOIS"
+  },
+  "60": {
+   "label": "BOIS"
+  },
+  "26": {
+   "label": "BOIS - MEULIERE"
+  },
+  "29": {
+   "label": "MEULIERE - AUTRES"
+  },
+  "32": {
+   "label": "BETON - MEULIERE"
+  },
+  "49": {
+   "label": "BRIQUES - AUTRES"
+  },
+  "52": {
+   "label": "AGGLOMERE - MEULIERE"
+  },
+  "06": {
+   "label": "BOIS"
+  },
+  "46": {
+   "label": "BOIS - BRIQUES"
+  },
+  "43": {
+   "label": "BETON - BRIQUES"
+  },
+  "53": {
+   "label": "AGGLOMERE - BETON"
+  },
+  "41": {
+   "label": "BRIQUES - PIERRE"
+  },
+  "42": {
+   "label": "BRIQUES - MEULIERE"
+  },
+  "51": {
+   "label": "AGGLOMERE - PIERRE"
+  },
+  "69": {
+   "label": "BOIS - AUTRES"
+  },
+  "21": {
+   "label": "MEULIERE - PIERRE"
+  },
+  "65": {
+   "label": "AGGLOMERE - BOIS"
+  },
+  "91": {
+   "label": "PIERRE - AUTRES"
+  },
+  "94": {
+   "label": "BRIQUES - AUTRES"
+  },
+  "95": {
+   "label": "AGGLOMERE - AUTRES"
+  },
+  "0": {
+   "label": "INDETERMINE"
+  },
+  "1": {
+   "label": "PIERRE"
+  },
+  "11": {
+   "label": "PIERRE"
+  },
+  "2": {
+   "label": "MEULIERE"
+  },
+  "22": {
+   "label": "MEULIERE"
+  },
+  "3": {
+   "label": "BETON"
+  },
+  "31": {
+   "label": "BETON - PIERRE"
+  },
+  "33": {
+   "label": "BETON"
+  },
+  "4": {
+   "label": "BRIQUES"
+  },
+  "44": {
+   "label": "BRIQUES"
+  },
+  "5": {
+   "label": "AGGLOMERE"
+  },
+  "55": {
+   "label": "AGGLOMERE"
+  },
+  "6": {
+   "label": "BOIS"
+  },
+  "61": {
+   "label": "BOIS - PIERRE"
+  },
+  "62": {
+   "label": "BOIS - MEULIERE"
+  },
+  "63": {
+   "label": "BETON - BOIS"
+  },
+  "64": {
+   "label": "BOIS - BRIQUES"
+  },
+  "66": {
+   "label": "BOIS"
+  },
+  "9": {
+   "label": "AUTRES"
+  },
+  "92": {
+   "label": "MEULIERE - AUTRES"
+  },
+  "93": {
+   "label": "BETON - AUTRES"
+  },
+  "96": {
+   "label": "BOIS - AUTRES"
+  },
+  "99": {
+   "label": "AUTRES"
+  }
+ },
+ "materiaux_de_la_toiture": {
+  "(null)": {
+   "label": "(null): no value, building not matched in land records"
+  },
+  "10": {
+   "label": "TUILES"
+  },
+  "00": {
+   "label": "INDETERMINE"
+  },
+  "(vide)": {
+   "label": "(empty): matched in land records, no material given"
+  },
+  "01": {
+   "label": "TUILES"
+  },
+  "40": {
+   "label": "BETON"
+  },
+  "13": {
+   "label": "TUILES - ZINC ALUMINIUM"
+  },
+  "90": {
+   "label": "AUTRES"
+  },
+  "09": {
+   "label": "AUTRES"
+  },
+  "04": {
+   "label": "BETON"
+  },
+  "30": {
+   "label": "ZINC ALUMINIUM"
+  },
+  "14": {
+   "label": "BETON - TUILES"
+  },
+  "03": {
+   "label": "ZINC ALUMINIUM"
+  },
+  "19": {
+   "label": "TUILES - AUTRES"
+  },
+  "20": {
+   "label": "ARDOISES"
+  },
+  "49": {
+   "label": "BETON - AUTRES"
+  },
+  "12": {
+   "label": "ARDOISES - TUILES"
+  },
+  "34": {
+   "label": "BETON - ZINC ALUMINIUM"
+  },
+  "02": {
+   "label": "ARDOISES"
+  },
+  "39": {
+   "label": "ZINC ALUMINIUM - AUTRES"
+  },
+  "23": {
+   "label": "ARDOISES - ZINC ALUMINIUM"
+  },
+  "29": {
+   "label": "ARDOISES - AUTRES"
+  },
+  "31": {
+   "label": "TUILES - ZINC ALUMINIUM"
+  },
+  "94": {
+   "label": "BETON - AUTRES"
+  },
+  "41": {
+   "label": "BETON - TUILES"
+  },
+  "42": {
+   "label": "ARDOISES - BETON"
+  },
+  "0": {
+   "label": "INDETERMINE"
+  },
+  "1": {
+   "label": "TUILES"
+  },
+  "11": {
+   "label": "TUILES"
+  },
+  "2": {
+   "label": "ARDOISES"
+  },
+  "21": {
+   "label": "ARDOISES - TUILES"
+  },
+  "22": {
+   "label": "ARDOISES"
+  },
+  "24": {
+   "label": "ARDOISES - BETON"
+  },
+  "3": {
+   "label": "ZINC ALUMINIUM"
+  },
+  "32": {
+   "label": "ARDOISES - ZINC ALUMINIUM"
+  },
+  "33": {
+   "label": "ZINC ALUMINIUM"
+  },
+  "4": {
+   "label": "BETON"
+  },
+  "43": {
+   "label": "BETON - ZINC ALUMINIUM"
+  },
+  "44": {
+   "label": "BETON"
+  },
+  "9": {
+   "label": "AUTRES"
+  },
+  "91": {
+   "label": "TUILES - AUTRES"
+  },
+  "92": {
+   "label": "ARDOISES - AUTRES"
+  },
+  "93": {
+   "label": "ZINC ALUMINIUM - AUTRES"
+  },
+  "99": {
+   "label": "AUTRES"
+  }
+ }
+}

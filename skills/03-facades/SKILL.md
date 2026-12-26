@@ -8,8 +8,8 @@ description: "Relief façades (pilasters, cornices, pediments, arches, windows) 
 
 Our first attempt, flat painted façades, was not good. What changed the result: real volumes placed in front of the measured wall, catching the light.
 
-- `outils/facades/relief.js`: `box`, `pilaster`, `cornice`, `modillions`, `fronton`, `archFrame`, `fenetre`, `oculus`, `niche`, `balustrade`.
-- `outils/facades/kit.js`: `frontGroup` (local frame of a wall), `facadeDecal`, `pediment`, `belfry`.
+- `tools/facades/relief.js`: `box`, `pilaster`, `cornice`, `modillions`, `fronton`, `archFrame`, `fenetre`, `oculus`, `niche`, `balustrade`.
+- `tools/facades/kit.js`: `frontGroup` (local frame of a wall), `facadeDecal`, `pediment`, `belfry`.
 
 ## Method
 1. References: street photos (Panoramax), Wikimedia Commons, your own photos.

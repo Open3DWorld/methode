@@ -7,10 +7,10 @@ description: "Large buildings, roofs and complex structures faithful to LiDAR wi
 # Getting volumes right
 
 ~~~
-python outils/volumes/lidar_mass.py NAME 0.25 building_id …
-node outils/volumes/mass_simplify.mjs NAME 0.15
+python tools/volumes/lidar_mass.py NAME 0.25 building_id …
+node tools/volumes/mass_simplify.mjs NAME 0.15
 ~~~
-`DATA_DIR` and `ORIGINE` point to your data. `FLAT=id,id` forces a flat roof. The roof photo uses the IGN layer in `COUCHE` (`PCRS34` = Hérault; elsewhere `ORTHOIMAGERY.ORTHOPHOTOS`).
+`DATA_DIR` and `ORIGIN` point to your data. `FLAT=id,id` forces a flat roof. The roof photo uses the IGN layer in `LAYER` (`PCRS34` = Hérault; elsewhere `ORTHOIMAGERY.ORTHOPHOTOS`).
 
 ## Golden rule: regularise
 Copying the survey gives stair-step edges, broken slabs and zigzags.
