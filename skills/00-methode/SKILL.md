@@ -1,28 +1,30 @@
 ---
-name: methode-ville-3d
-description: "À lire avant tout chantier 3D avec un agent : brief, références, boucle de contrôle, critères d'arrêt."
+name: 3d-city-method
+description: "Read before any 3D work with an agent: brief, references, review loop, stop criteria."
 ---
-# Travailler avec un agent
+🇬🇧 English · [🇫🇷 Français](SKILL.fr.md)
 
-Un brief d'une phrase donne un premier jet. Un brief avec une « définition de terminé » donne un résultat qui tient.
+# Working with an agent
 
-## Le brief
+A one-sentence brief gives a first draft. A brief with a "definition of done" gives a result that holds.
+
+## The brief
 ~~~
-OBJECTIF : quoi, où, pour quel effet (une phrase).
-RÉFÉRENCES : ce qui est vérifié (photo, relevé) séparé de ce qui est supposé.
-CONTRAINTES : droites droites, courbes lisses, rien d'inventé, matériaux partagés.
-INTERDITS : photo plaquée à la place d'un modèle, bruit du LiDAR recopié tel quel.
-TERMINÉ QUAND : zéro erreur de page, captures regardées (ensemble, oblique, rasant),
-                relecture par un agent qui n'a pas écrit le code, mesures avant/après.
+GOAL: what, where, for which effect (one sentence).
+REFERENCES: what is verified (photo, survey) kept apart from what is assumed.
+CONSTRAINTS: straight lines straight, smooth curves, nothing invented, shared materials.
+FORBIDDEN: a pasted photo instead of a model, LiDAR noise copied as is.
+DONE WHEN: zero page errors, screenshots looked at (overview, oblique, low angle),
+           reviewed by an agent that did not write the code, before/after measurements.
 ~~~
 
-## La boucle
-1. Chercher si ça existe déjà (projet, module, dépôt open source) avant de coder.
-2. Réunir les références, puis **un seul** changement à la fois, sur une copie.
-3. Regarder les captures. Un agent qui code la 3D sans regarder livre des défauts évidents.
-4. Faire juger par un agent neuf, en lecture seule. Trois tours au plus.
-5. Noter la méthode retenue ET les ratés dans un registre, pour ne pas les repayer.
+## The loop
+1. Check whether it already exists (project, module, open-source repository) before coding.
+2. Gather references, then **one** change at a time, on a copy.
+3. Look at the screenshots. An agent that writes 3D without looking ships obvious defects.
+4. Have a fresh agent judge it, read-only. Three rounds at most.
+5. Write down the method kept AND the failures, so you do not pay for them twice.
 
-## À refuser
-- « C'est fait » sans capture ni mesure.
-- Une hypothèse présentée comme une cause : on a cherché un défaut de rendu logiciel pendant que la vraie cause était une couche de peinture posée sur le pavage. On l'a trouvée en masquant les couches une à une.
+## Reject
+- "Done" without a screenshot or a measurement.
+- A guess presented as a cause: we chased a software rendering bug while the real cause was a layer of road paint lying on the paving. We found it by hiding layers one by one.

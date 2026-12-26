@@ -1,17 +1,19 @@
 ---
-name: vegetation-modeles-3d
-description: "Arbres, objets 3D, image vers 3D, Blender et licences."
+name: vegetation-and-3d-models
+description: "Trees, 3D objects, image to 3D, Blender and licences."
 ---
-# Arbres et objets
+🇬🇧 English · [🇫🇷 Français](SKILL.fr.md)
 
-## Arbres
-Positions et hauteurs tirées du LiDAR ou de l'inventaire communal. De près : [EZ-Tree](https://github.com/dgreenheck/ez-tree) ou [ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) (MIT). De loin : « imposteurs » (l'arbre photographié sous plusieurs angles au chargement, puis affiché sur un seul rectangle).
+# Trees and objects
 
-## Objets et monuments
-- D'abord le code (formes paramétrables) : léger, modifiable, sans droits tiers. Les statues peuvent se sculpter par champ de distance.
-- Modèles téléchargés : lire la licence de chaque fichier, tenir une page de crédits.
-- Image vers 3D (TripoSG, tourne sur 8 Go de mémoire graphique) : la forme est souvent bonne, la surface faible. Nos essais : maillages non étanches et bien trop denses. Nettoyer et réduire avant usage.
-- Alléger avec gltf-transform et meshoptimizer.
+## Trees
+Positions and heights from LiDAR or the town's inventory. Up close: [EZ-Tree](https://github.com/dgreenheck/ez-tree) or [ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) (MIT). Far away: impostors (the tree is photographed from several angles at load time, then shown on a single rectangle).
 
-## Blender avec un agent
-Lui faire rendre des vues (face, profil, dessus) et les comparer à la référence après chaque passe.
+## Objects and monuments
+- Code first (parametric shapes): light, editable, no third-party rights. Statues can be sculpted with distance fields.
+- Downloaded models: read each file's licence and keep a credits page.
+- Image to 3D (TripoSG, runs on 8 GB of graphics memory): shape is often good, surface weak. In our tests meshes were not watertight and far too dense. Clean and reduce before use.
+- Slim down with gltf-transform and meshoptimizer.
+
+## Blender with an agent
+Have it render views (front, side, top) and compare them with the reference after each pass.

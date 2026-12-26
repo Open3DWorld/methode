@@ -1,23 +1,25 @@
 ---
-name: facades-pierre
-description: "Façades en relief (pilastres, corniches, frontons, arcs, fenêtres) à partir de références."
+name: stone-facades
+description: "Relief façades (pilasters, cornices, pediments, arches, windows) built from references."
 ---
-# La pierre
+🇬🇧 English · [🇫🇷 Français](SKILL.fr.md)
 
-Notre premier essai, des façades peintes à plat, n'était « pas ouf ». Ce qui a changé le résultat : de vrais volumes posés devant le mur mesuré, qui accrochent la lumière.
+# Stone
 
-- `outils/facades/relief.js` : `box`, `pilaster`, `cornice`, `modillions`, `fronton`, `archFrame`, `fenetre`, `oculus`, `niche`, `balustrade`.
-- `outils/facades/kit.js` : `frontGroup` (repère local d'un mur), `facadeDecal`, `pediment`, `belfry`.
+Our first attempt, flat painted façades, was not good. What changed the result: real volumes placed in front of the measured wall, catching the light.
 
-## Méthode
-1. Références : photos de rue (Panoramax), Wikimedia Commons, vos propres photos.
-2. Choisir la façade principale sur les photos : « le côté libre le plus long » est souvent faux.
-3. Une série d'immeubles semblables = un générateur et une ligne de paramètres par immeuble.
-4. N'ajouter que ce qu'on voit sur les références.
+- `outils/facades/relief.js`: `box`, `pilaster`, `cornice`, `modillions`, `fronton`, `archFrame`, `fenetre`, `oculus`, `niche`, `balustrade`.
+- `outils/facades/kit.js`: `frontGroup` (local frame of a wall), `facadeDecal`, `pediment`, `belfry`.
 
-## Droits
-Les photos de moteurs de recherche, de vidéos et les plans d'architecte servent à regarder, jamais à publier. Pour toute image republiée : noter auteur et licence.
+## Method
+1. References: street photos (Panoramax), Wikimedia Commons, your own photos.
+2. Pick the main façade from photos: "the longest free side" is often wrong.
+3. A row of similar buildings = one generator and one line of parameters per building.
+4. Add only what the references show.
 
-## Pièges
-- Un contour tourné dans le mauvais sens inverse les normales (tester le signe de l'aire).
-- Un matériau neuf par pièce empêche la fusion : utiliser le cache `mat()`.
+## Rights
+Photos from search engines, videos and architects' drawings are for looking, never for publishing. For every republished image, record author and licence.
+
+## Pitfalls
+- An outline wound the wrong way flips normals (test the sign of the area).
+- A new material per part prevents merging: use the `mat()` cache.

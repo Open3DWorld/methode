@@ -1,16 +1,18 @@
 ---
-name: interface-et-son
-description: "Interface qui s'efface devant la carte et ambiance sonore synthétisée."
+name: interface-and-sound
+description: "An interface that fades behind the map, and a synthesised soundscape."
 ---
-# Interface et son
+🇬🇧 English · [🇫🇷 Français](SKILL.fr.md)
+
+# Interface and sound
 
 ## Interface
-- La ville est le produit : peu de texte, pas d'étiquettes inutiles.
-- Fiche au clic avec source et licence.
-- Tester à 390 px de large : boutons et étiquettes se chevauchent vite.
+- The city is the product: little text, no useless labels.
+- Click for a card with source and licence.
+- Test at 390 px wide: buttons and labels overlap quickly.
 
-## Son, sans aucun fichier audio
-Web Audio synthétise l'air, la circulation, les oiseaux, les fontaines, les cloches. L'écoute suit le point visé, la portée dépend du zoom, une source inaudible est débranchée. Désactivé par défaut.
-- Eau et vent : bruit rose filtré (un bruit blanc siffle).
-- Un oscillateur lent branché sur un réglage s'ajoute à sa valeur : sa profondeur est une amplitude absolue.
-- Des mesures ne disent pas si c'est agréable : quelqu'un doit écouter.
+## Sound, without any audio file
+Web Audio synthesises air, traffic, birds, fountains and bells. Listening follows the point you look at, range depends on zoom, an inaudible source is disconnected. Off by default.
+- Water and wind: filtered pink noise (white noise hisses).
+- A slow oscillator plugged into a parameter adds to its value: its depth is an absolute amplitude.
+- Measurements do not tell whether it is pleasant: someone has to listen.

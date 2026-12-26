@@ -1,19 +1,21 @@
 ---
-name: volumes-lidar
-description: "Gros bâtiments, toits et structures complexes fidèles au LiDAR sans recopier son bruit."
+name: lidar-volumes
+description: "Large buildings, roofs and complex structures faithful to LiDAR without copying its noise."
 ---
-# Les volumes justes
+🇬🇧 English · [🇫🇷 Français](SKILL.fr.md)
+
+# Getting volumes right
 
 ~~~
-python outils/volumes/lidar_mass.py NOM 0.25 id_batiment …
-node outils/volumes/mass_simplify.mjs NOM 0.15
+python outils/volumes/lidar_mass.py NAME 0.25 building_id …
+node outils/volumes/mass_simplify.mjs NAME 0.15
 ~~~
-`DATA_DIR` et `ORIGINE` désignent vos données. `FLAT=id,id` force un toit plat. La photo du toit utilise la couche IGN de `COUCHE` (`PCRS34` = Hérault ; ailleurs `ORTHOIMAGERY.ORTHOPHOTOS`).
+`DATA_DIR` and `ORIGINE` point to your data. `FLAT=id,id` forces a flat roof. The roof photo uses the IGN layer in `COUCHE` (`PCRS34` = Hérault; elsewhere `ORTHOIMAGERY.ORTHOPHOTOS`).
 
-## La règle d'or : régulariser
-Recopier le relevé donne des bords en escalier, des dalles coupées et des zigzags.
-- Lisser les contours (iso-ligne d'un masque flouté), relier les pièces continues.
-- Ne couper qu'aux vraies marches (pente > 45 %). N'arrondissez pas les rampes en « niveaux ».
-- Sous une passerelle, le LiDAR ne voit rien : combler si la hauteur est la même des deux côtés.
-- Prendre les hauteurs au cœur de l'objet : au bord, la médiane mélange le sol.
-- Avant de modéliser, vérifier sur la vue aérienne quel bâtiment est le bon.
+## Golden rule: regularise
+Copying the survey gives stair-step edges, broken slabs and zigzags.
+- Smooth outlines (iso-line of a blurred mask) and connect continuous parts.
+- Cut only at real steps (slope > 45%). Do not round ramps into "floors".
+- LiDAR sees nothing under a footbridge: fill in if the height matches on both sides.
+- Take heights from the core of the object: at the edge, the median mixes in the ground.
+- Before modelling, check on the aerial view which building is the right one.

@@ -1,22 +1,24 @@
 ---
-name: donnees-en-direct
-description: "Animer une ville 3D avec des données ouvertes en direct : transports, vélos, rivières, météo."
+name: live-data
+description: "Bring a 3D city to life with live open data: transit, bikes, rivers, weather."
 ---
-# Le monde en direct
+🇬🇧 English · [🇫🇷 Français](SKILL.fr.md)
 
-Les données ouvertes permettent de recréer le réel (terrain, bâtiments), puis de le faire vivre.
+# The world, live
 
-| Donnée | Où | À faire |
+Open data lets you recreate reality (terrain, buildings), then bring it to life.
+
+| Data | Where | What to do |
 |---|---|---|
-| Trams et bus | GTFS-RT sur transport.data.gouv.fr | placer les véhicules sur leur tracé |
-| Vélos | GBFS | remplir les stations |
-| Rivières | Hub'Eau | régler le niveau de l'eau |
-| Météo | Open-Meteo | pluie, nuages, lumière |
+| Trams and buses | GTFS-RT on transport.data.gouv.fr | place vehicles on their route |
+| Bikes | GBFS | fill the stations |
+| Rivers | Hub'Eau | set the water level |
+| Weather | Open-Meteo | rain, clouds, light |
 
-- Afficher source et heure. Une donnée périmée ne se présente jamais comme du direct.
-- Entre deux relevés, la position est calculée : le dire.
-- Si le navigateur ne peut pas lire le flux, passer par un relais à liste fermée, avec cache.
-- Prévoir la panne : la ville doit rester utilisable sans le flux.
-- Jamais de personnes identifiables.
+- Show source and time. Stale data is never presented as live.
+- Between two readings the position is computed: say so.
+- If the browser cannot read the feed, use a closed-list relay with caching.
+- Plan for failure: the city must stay usable without the feed.
+- Never identifiable people.
 
-Licences différentes d'un flux à l'autre (Licence Ouverte, ODbL, CC BY) : les lire et les citer.
+Licences differ from feed to feed (Licence Ouverte, ODbL, CC BY): read and credit them.

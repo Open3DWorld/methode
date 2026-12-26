@@ -1,16 +1,18 @@
-# Données, outils et idées
+🇬🇧 English · [🇫🇷 Français](CREDITS.fr.md)
 
-## Données
-- IGN (LiDAR HD, BD TOPO, BD ORTHO, PCRS image) : Licence Ouverte 2.0.
-- OpenStreetMap : ODbL.
-- Wikimedia Commons, Panoramax : licence propre à chaque image.
+# Data, tools and ideas
 
-## Outils et bibliothèques
-- Three.js, meshoptimizer : MIT.
-- AllWeatherJS, AlltagJS (maxliebscher) : MIT.
-- EZ-Tree (dgreenheck), ProcThreeTree (SamG-Coder) : MIT.
-- Humanoit (azakhary), pour les personnages : MIT.
-- threejs-skills (CloudAI-X), world-taste (StarKnightt) : MIT.
-- TripoSG (VAST-AI-Research), image vers 3D : MIT.
-- EL4CTEO/blender-skills : MIT.
-- L'étalonnage reprend une idée de csdjk/GameDev-AI (MIT), code réécrit.
+## Data
+- IGN (LiDAR HD, BD TOPO, BD ORTHO, PCRS imagery): Licence Ouverte 2.0.
+- OpenStreetMap: ODbL.
+- Wikimedia Commons, Panoramax: each image has its own licence.
+
+## Tools and libraries
+- Three.js, meshoptimizer: MIT.
+- AllWeatherJS, AlltagJS (maxliebscher): MIT.
+- EZ-Tree (dgreenheck), ProcThreeTree (SamG-Coder): MIT.
+- Humanoit (azakhary), for characters: MIT.
+- threejs-skills (CloudAI-X), world-taste (StarKnightt): MIT.
+- TripoSG (VAST-AI-Research), image to 3D: MIT.
+- EL4CTEO/blender-skills: MIT.
+- Colour grading borrows an idea from csdjk/GameDev-AI (MIT), code rewritten.

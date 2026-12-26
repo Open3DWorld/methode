@@ -1,17 +1,19 @@
 ---
-name: performance-ville-3d
-description: "Fusion, instances, préchauffage et mesure des saccades."
+name: 3d-city-performance
+description: "Merging, instancing, warm-up and measuring stutters."
 ---
-# Rester fluide
+🇬🇧 English · [🇫🇷 Français](SKILL.fr.md)
 
-Chez nous la limite était le plus souvent le nombre d'appels de dessin, pas la taille de l'écran.
+# Staying smooth
 
-- Fusionner le fixe par matériau : `bakeStatic` (`outils/rendu/fusion-statique.js`).
-- Instancier les répétitions. Ombre portée seulement pour les vrais volumes.
-- Préchauffer autour du marcheur (`outils/rendu/prechauffe.js`) : sans cela, textures et shaders partent dans la première image qui les voit et elle se fige.
-- Étaler les envois à la carte graphique ; réutiliser les tableaux pour éviter les pauses du ramasse-miettes.
+For us the limit was mostly the number of draw calls, not the screen size.
 
-## Mesurer juste
-- Attendre deux images complètes après avoir bougé la caméra : mesuré trop tôt, nous lisions 7,7 millions de triangles au lieu de 14,5.
-- Le rendu logiciel compte juste les triangles, mais ne dit rien de la fluidité.
-- Comparer en alternance (A, B, B, A), même caméra, plusieurs passages.
+- Merge static geometry by material: `bakeStatic` (`outils/rendu/fusion-statique.js`).
+- Instance repetitions. Cast shadows only for real volumes.
+- Warm up around the walker (`outils/rendu/prechauffe.js`): otherwise textures and shaders all go in the first frame that sees them, and it freezes.
+- Spread uploads to the graphics card; reuse arrays to avoid garbage collection pauses.
+
+## Measure correctly
+- Wait two full frames after moving the camera: measured too early, we read 7.7 million triangles instead of 14.5.
+- Software rendering counts triangles correctly but says nothing about smoothness.
+- Compare alternately (A, B, B, A), same camera, several runs.

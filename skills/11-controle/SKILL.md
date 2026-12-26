@@ -1,26 +1,28 @@
 ---
-name: controle-et-juge
-description: "Audit automatique des vues et relecture par un agent indépendant."
+name: audit-and-judge
+description: "Automated audit of views and review by an independent agent."
 ---
-# Prouver que c'est fidèle
+🇬🇧 English · [🇫🇷 Français](SKILL.fr.md)
+
+# Proving it is faithful
 
 ~~~
-node outils/controle/audit.mjs site audits/essai [--only centre] [--gpu] [--chrome CHEMIN]
-python outils/controle/audit_board.py audits/essai [audits/precedent]
+node outils/controle/audit.mjs site audits/try [--only centre] [--gpu] [--chrome PATH]
+python outils/controle/audit_board.py audits/try [audits/previous]
 ~~~
-Dépendance : `playwright-core`. Vues à décrire dans `outils/controle/audit_views.json`.
+Dependency: `playwright-core`. Describe views in `outils/controle/audit_views.json`.
 
-Votre page doit fournir :
-- `window.lookAt(x, y, zoom, azimut, inclinaison)` ;
-- `window.__three = { renderer, scene, camera }` ;
-- un élément `#load` retiré quand la scène est prête.
+Your page must provide:
+- `window.lookAt(x, y, zoom, azimuth, tilt)`;
+- `window.__three = { renderer, scene, camera }`;
+- a `#load` element removed when the scene is ready.
 
-## Le juge
-Un agent neuf, qui n'a pas écrit le code, reçoit les planches et la consigne :
+## The judge
+A fresh agent that did not write the code gets the boards and this instruction:
 ~~~
-Lecture seule. Décris uniquement ce que tu vois, écris « à vérifier » si tu doutes.
-Cherche : éléments qui flottent ou se traversent, bords en escalier, trous,
-matière plastique, répétitions, lumière plate, textes superposés.
-Pour chaque défaut : vue, endroit, gravité. Puis les trois à corriger d'abord.
+Read only. Describe only what you see, write "to check" when in doubt.
+Look for: floating or intersecting elements, stair-step edges, holes,
+plastic-looking materials, repetitions, flat lighting, overlapping text.
+For each defect: view, place, severity. Then the three to fix first.
 ~~~
-Sur des planches réduites il rate les détails fins : lui donner les captures d'origine pour les juger.
+On reduced boards it misses fine details: give it the original screenshots to judge those.

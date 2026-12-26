@@ -1,13 +1,15 @@
 ---
-name: sols-voirie
-description: "Rues, pavages, marquages, murs et escaliers précis."
+name: ground-and-streets
+description: "Accurate streets, paving, road markings, walls and stairs."
 ---
-# Le sol
+🇬🇧 English · [🇫🇷 Français](SKILL.fr.md)
 
-- Photo aérienne : BD ORTHO partout ; le PCRS image (environ 5 cm) là où la collectivité l'a produit (`pcrs_fetch.py`).
-- Murs et marches : si votre métropole publie son PCRS vecteur (précision annoncée de quelques centimètres), tirer les arêtes hautes et basses plutôt que deviner.
-- Marquages : les dessiner en texture sur des contours lissés (depuis OpenStreetMap), ne pas étirer la photo floue.
-- Draper une forme sur le terrain : grille fine et hauteur sommet par sommet, sinon de grands triangles traversent le sol.
+# The ground
 
-## Diagnostiquer un sol bizarre
-Le sol empile plusieurs couches (terrain, chaussée, marquages). Les masquer une à une avant de toucher au shader.
+- Aerial photo: BD ORTHO everywhere; PCRS imagery (about 5 cm) where the local authority produced it (`pcrs_fetch.py`).
+- Walls and steps: if your metropolis publishes its vector PCRS (announced accuracy of a few centimetres), use the top and bottom edges instead of guessing.
+- Markings: draw them as textures on smoothed outlines (from OpenStreetMap), do not stretch the blurry photo.
+- Draping a shape on terrain: fine grid and per-vertex height, otherwise large triangles cut through the ground.
+
+## Diagnosing strange ground
+The ground stacks several layers (terrain, road, markings). Hide them one by one before touching the shader.

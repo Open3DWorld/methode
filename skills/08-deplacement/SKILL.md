@@ -1,15 +1,17 @@
 ---
-name: marcher-dans-la-ville
-description: "Vue à pied, collisions, pas sur les pentes, visites guidées."
+name: walking-in-the-city
+description: "Street-level view, collisions, steps on slopes, guided tours."
 ---
-# Marcher dedans
+🇬🇧 English · [🇫🇷 Français](SKILL.fr.md)
 
-Nous n'avons **pas** utilisé de moteur physique pour la ville : des règles simples suffisent.
+# Walking inside
 
-- Collisions : emprises des bâtiments dans une grille, rayon de 45 cm, glissement le long des murs, pas de 30 cm au plus. Arbres et mobilier : `outils/deplacement/collisions.js`.
-- Pieds sur les pentes et les marches : `outils/deplacement/pieds.js` (cinématique inverse, pied d'appui verrouillé). Écrit pour notre squelette : à adapter.
-- Caméra à 1,70 m ; la carte reste la référence pour les chargements.
-- Test : des dizaines de marches aléatoires contre les murs, zéro position à l'intérieur.
-- Visites guidées : itinéraire calculé dans les rues (A* sur grille), pas dessiné à la main.
+We did **not** use a physics engine for the city: simple rules are enough.
 
-Pour des véhicules ou des objets qui tombent, regarder Rapier : nous ne l'avons que testé à part.
+- Collisions: building footprints in a grid, 45 cm radius, sliding along walls, 30 cm step at most. Trees and street furniture: `outils/deplacement/collisions.js`.
+- Feet on slopes and steps: `outils/deplacement/pieds.js` (inverse kinematics, support foot locked). Written for our skeleton: adapt it.
+- Camera at 1.70 m; the map stays the reference for loading.
+- Test: dozens of random walks into walls, zero positions inside.
+- Guided tours: route computed in the streets (A* on a grid), not drawn by hand.
+
+For vehicles or falling objects, look at Rapier: we only tested it separately.

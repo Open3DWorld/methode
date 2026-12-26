@@ -1,33 +1,35 @@
 ---
-name: carte-donnees-ouvertes
-description: "Construire relief, bâtiments et couleurs d'une commune française depuis LiDAR HD, BD TOPO et BD ORTHO."
+name: open-data-map
+description: "Build the terrain, buildings and colours of a French town from LiDAR HD, BD TOPO and BD ORTHO."
 ---
-# La ville sort du sol
+🇬🇧 English · [🇫🇷 Français](SKILL.fr.md)
 
-Scripts : `outils/carte/src/` (Node). Aucune clé d'API : tout vient de la Géoplateforme IGN.
+# The city rises from the ground
 
-1. Copier `outils/carte/config/exemple-nimes.json`, changer les coins `sw` / `ne` (longitude, latitude). Commencer petit.
-2. Lancer dans l'ordre :
+Scripts: `outils/carte/src/` (Node). No API key: everything comes from the IGN Géoplateforme.
+
+1. Copy `outils/carte/config/exemple-nimes.json` and change the `sw` / `ne` corners (longitude, latitude). Start small.
+2. Run in order:
 ~~~
-node fetch_data.mjs config.json data          # relief et surface LiDAR 0,5 m + BD TOPO
-node prepare.mjs data                         # classes, bâtiments
-node fetch_ortho.mjs data --irc               # photo aérienne couleur et infrarouge
-node lean_field.mjs data                      # décalage de perspective de la photo
-node sun_probe2.mjs data --out sun2.json      # direction du soleil de la prise de vue
-node colorize.mjs data --workers 4            # couleurs mesurées, ombres retirées
+node fetch_data.mjs config.json data          # 0.5 m LiDAR terrain and surface + BD TOPO
+node prepare.mjs data                         # classes, buildings
+node fetch_ortho.mjs data --irc               # colour and infrared aerial photo
+node lean_field.mjs data                      # perspective offset of the photo
+node sun_probe2.mjs data --out sun2.json      # sun direction when the photo was taken
+node colorize.mjs data --workers 4            # measured colours, shadows removed
 node fetch_bdtopo_attrs.mjs data
-node walls.mjs data                           # couleurs de façade
+node walls.mjs data                           # façade colours
 ~~~
-3. Au choix :
-   - maquette 3D : `ORIGINE=E,N node outils/maquette/prep3d.mjs data - site/data` (demande ImageMagick ; E,N = point d'origine en Lambert-93) ;
-   - vue isométrique : `node tiles.mjs --data data --out out --style day`, puis `make_pyramid.mjs` et `assemble_level.mjs`.
+3. Then choose:
+   - 3D model: `ORIGINE=E,N node outils/maquette/prep3d.mjs data - site/data` (needs ImageMagick; E,N = origin point in Lambert-93);
+   - isometric view: `node tiles.mjs --data data --out out --style day`, then `make_pyramid.mjs` and `assemble_level.mjs`.
 
-## Contrôler
-- Vérifier la couverture LiDAR HD avant de tout télécharger.
-- Regarder la couleur au sol à côté de la photo aérienne (`colorize.mjs` invalide les ombres et les voitures).
-- `walls.mjs` contient des palettes et des monuments calés sur Montpellier : **à adapter** (listes `LANDMARKS` et `ANTIGONE`).
+## Check
+- Verify LiDAR HD coverage before downloading everything.
+- Compare ground colour with the aerial photo (`colorize.mjs` discards shadows and cars).
+- `walls.mjs` holds palettes and monuments tuned for Montpellier: **adapt them** (`LANDMARKS` and `ANTIGONE` lists).
 
-## Pièges
-- Le LiDAR voit les arbres comme des obstacles et les façades vitrées comme du feuillage (`fix_facade_noise.mjs`, `fix_roof_edges.mjs`).
-- Une grille de fenêtres posée partout donne des fenêtres à un arc de triomphe : traiter les monuments à part.
-- Le serveur Overpass principal peut bannir votre adresse : prévoir un miroir et une requête à la fois.
+## Pitfalls
+- LiDAR sees trees as obstacles and glass façades as foliage (`fix_facade_noise.mjs`, `fix_roof_edges.mjs`).
+- A window grid applied everywhere gives windows to a triumphal arch: treat monuments separately.
+- The main Overpass server can ban your address: have a mirror and send one request at a time.
