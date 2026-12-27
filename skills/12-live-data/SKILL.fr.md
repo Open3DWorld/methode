@@ -32,4 +32,4 @@ Les licences changent d'un flux à l'autre (Licence Ouverte, ODbL, CC BY) : les 
 ---
 *Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
 
-[← 11-audit](../11-audit/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md)
+[← 11-audit](../11-audit/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [13-assets →](../13-assets/SKILL.fr.md)

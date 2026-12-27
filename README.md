@@ -47,6 +47,7 @@ How streets, buildings, trees and vehicles are identified, with the rules, the n
 | 10 | Staying smooth | [10-performance](skills/10-performance/SKILL.md) |
 | 11 | Proving it is faithful | [11-audit](skills/11-audit/SKILL.md) |
 | 12 | Bringing the city to life with live data | [12-live-data](skills/12-live-data/SKILL.md) |
+| 13 | Improve an object and publish it as a 3D pack | [13-assets](skills/13-assets/SKILL.md) |
 
 ## What this repository is, and is not
 

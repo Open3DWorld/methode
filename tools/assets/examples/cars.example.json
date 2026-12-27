@@ -1,0 +1,59 @@
+[
+  {
+    "src": "208.glb",
+    "id": "peugeot-208",
+    "wheelRadius": 0.33,
+    "frontX": 1.27,
+    "rearX": -1.35,
+    "outerY": 0.845,
+    "tyreWidth": 0.205,
+    "paint": [
+      "Scene_-_Root"
+    ],
+    "hue": [
+      30,
+      62
+    ],
+    "colours": [
+      [
+        "Jaune Faro",
+        "#e0b415"
+      ],
+      [
+        "Bleu Vertigo",
+        "#1f4f86"
+      ],
+      [
+        "Blanc Banquise",
+        "#eef0ef"
+      ]
+    ]
+  },
+  {
+    "src": "3008.glb",
+    "id": "peugeot-3008",
+    "wheelRadius": 0.372,
+    "frontX": 1.29,
+    "rearX": -1.38,
+    "outerY": 0.915,
+    "tyreWidth": 0.225,
+    "paint": [
+      "CarPaint_Flip1"
+    ],
+    "hue": null,
+    "colours": [
+      [
+        "Rouge Ultimate",
+        "#a0121c"
+      ],
+      [
+        "Blanc Nacré",
+        "#e9e7e0"
+      ],
+      [
+        "Gris Artense",
+        "#a7abad"
+      ]
+    ]
+  }
+]

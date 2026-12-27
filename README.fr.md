@@ -48,6 +48,7 @@ Comment les rues, les bâtiments, les arbres et les véhicules sont identifiés,
 | 10 | Rester fluide | [10-performance](skills/10-performance/SKILL.fr.md) |
 | 11 | Prouver que c'est fidèle | [11-audit](skills/11-audit/SKILL.fr.md) |
 | 12 | Faire vivre la ville en direct | [12-live-data](skills/12-live-data/SKILL.fr.md) |
+| 13 | Refaire un objet et le publier en pack 3D | [13-assets](skills/13-assets/SKILL.fr.md) |
 
 ## Ce que ce dépôt est, et n'est pas
 
