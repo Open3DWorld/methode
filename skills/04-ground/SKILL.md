@@ -49,6 +49,6 @@ These scripts are specific to Montpellier and not included; the rules are what m
 The ground stacks several layers (terrain, road, markings). Hide them one by one before touching the shader.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 03-facades](../03-facades/SKILL.md) · [All levels](../../README.md) · [05-light →](../05-light/SKILL.md)

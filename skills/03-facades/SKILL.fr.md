@@ -48,6 +48,6 @@ Les photos de moteurs de recherche, les vidéos et les plans d'architecte serven
 - Un panneau posé à la profondeur 0 cache les fenêtres posées à la profondeur 0.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [← 02-volumes](../02-volumes/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [04-ground →](../04-ground/SKILL.fr.md)

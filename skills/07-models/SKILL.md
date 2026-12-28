@@ -37,6 +37,6 @@ Some circles can fall on roofs or structures missing from BD TOPO. `fix_objects.
 Have it render front, side and top views, and compare them with the reference after each pass.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 06-water-shaders](../06-water-shaders/SKILL.md) · [All levels](../../README.md) · [08-movement →](../08-movement/SKILL.md)

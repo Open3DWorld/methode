@@ -83,6 +83,6 @@ Same place in Sète. Write down the date of each source and decide which one win
 - A window grid applied everywhere gives windows to a triumphal arch: treat monuments separately.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 00-method](../00-method/SKILL.md) · [All levels](../../README.md) · [02-volumes →](../02-volumes/SKILL.md)

@@ -37,6 +37,6 @@ Les coordonnées sont en mètres depuis le coin sud-ouest de la grille de donné
 Les ombres temps réel coûtent environ 25 % des images par seconde à pied chez nous : prévoir un bouton.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [← 04-ground](../04-ground/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [06-water-shaders →](../06-water-shaders/SKILL.fr.md)

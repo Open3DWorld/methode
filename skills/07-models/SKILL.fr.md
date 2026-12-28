@@ -37,6 +37,6 @@ Certains cercles peuvent tomber sur des toits ou des structures absentes de la B
 Lui faire rendre des vues de face, de profil et de dessus, et les comparer à la référence après chaque passe.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [← 06-water-shaders](../06-water-shaders/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [08-movement →](../08-movement/SKILL.fr.md)

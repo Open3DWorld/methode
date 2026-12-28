@@ -77,6 +77,6 @@ Les teintes utilisent l'extension glTF `KHR_materials_variants`. Nous l'avons co
 [Signalisation](https://github.com/Open3DWorld/signalisation-france) · [Rue](https://github.com/Open3DWorld/rue-francaise) · [Transports](https://github.com/Open3DWorld/transports-france) · [Végétation](https://github.com/Open3DWorld/vegetation-sud)
 
 ---
-*Voitures de l'illustration : « Nouvelle Peugeot 208 - lowpoly » par [GrunyStudio](https://sketchfab.com/3d-models/3d4a1578573645de9a2915e93b7edcf7) et « Peugeot 3008 » par [David_Holiday](https://sketchfab.com/3d-models/3e5e14fdb1f94f25a5b572caf518f55d), CC BY 4.0, modifiées. Rames © Enzo Valvasori. Images non couvertes par la licence MIT.*
+*Voitures de l'illustration : « Nouvelle Peugeot 208 - lowpoly » par [GrunyStudio](https://sketchfab.com/3d-models/3d4a1578573645de9a2915e93b7edcf7) et « Peugeot 3008 » par [David_Holiday](https://sketchfab.com/3d-models/3e5e14fdb1f94f25a5b572caf518f55d), CC BY 4.0, modifiées. Rames © OpenWorldFrance. Images non couvertes par la licence MIT.*
 
 [← 12-live-data](../12-live-data/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md)

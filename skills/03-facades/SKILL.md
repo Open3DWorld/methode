@@ -48,6 +48,6 @@ Photos from search engines, videos and architects' drawings are for looking, nev
 - A panel placed at depth 0 hides the windows placed at depth 0.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 02-volumes](../02-volumes/SKILL.md) · [All levels](../../README.md) · [04-ground →](../04-ground/SKILL.md)

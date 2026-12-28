@@ -30,6 +30,6 @@ La pluie s'appuie sur [AllWeatherJS](https://github.com/maxliebscher/AllWeatherJ
 - Pour trouver l'objet sous un pixel, lancer un rayon et lister toutes les surfaces traversées.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [← 05-light](../05-light/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [07-models →](../07-models/SKILL.fr.md)

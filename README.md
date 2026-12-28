@@ -65,6 +65,6 @@ To connect your map with others: [OpenWorld Standard](https://github.com/Open3DW
 
 Code and texts: MIT (texts also CC BY 4.0). Third-party data and tools: [CREDITS.md](CREDITS.md).
 
-Screenshots: Montpellier in Pocket 3D, © Enzo Valvasori, **not covered by the MIT licence**. Data shown: © IGN (Licence Ouverte 2.0), © OpenStreetMap contributors (ODbL), Montpellier Méditerranée Métropole (ODbL); 3D trees by PlantCatalog and others (CC BY 4.0).
+Screenshots: Montpellier in Pocket 3D, © OpenWorldFrance, **not covered by the MIT licence**. Data shown: © IGN (Licence Ouverte 2.0), © OpenStreetMap contributors (ODbL), Montpellier Méditerranée Métropole (ODbL); 3D trees by PlantCatalog and others (CC BY 4.0).
 
 Project: [openworldfrance.fr](https://openworldfrance.fr).

@@ -30,6 +30,6 @@ Rain relies on [AllWeatherJS](https://github.com/maxliebscher/AllWeatherJS) (MIT
 - To find the object under a pixel, cast a ray and list every surface it crosses.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 05-light](../05-light/SKILL.md) · [All levels](../../README.md) · [07-models →](../07-models/SKILL.md)

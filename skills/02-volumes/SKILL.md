@@ -36,6 +36,6 @@ Copying the survey gives stair-step edges, broken slabs and zigzags.
 Look at one overhead view and one close oblique view against photos. A faithful copy of the noise is a defect.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 01-map](../01-map/SKILL.md) · [All levels](../../README.md) · [03-facades →](../03-facades/SKILL.md)

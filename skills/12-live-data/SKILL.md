@@ -30,6 +30,6 @@ The [OpenWorld standard](https://github.com/Open3DWorld/openworld-standard) find
 Licences differ from feed to feed (Licence Ouverte, ODbL, CC BY): read and credit them.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 11-audit](../11-audit/SKILL.md) · [All levels](../../README.md) · [13-assets →](../13-assets/SKILL.md)

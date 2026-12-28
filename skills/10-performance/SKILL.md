@@ -28,6 +28,6 @@ Without warm-up, textures and shaders are all sent in the first frame that sees 
 - Compare alternately (A, B, B, A), same camera, several runs.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 09-interface-sound](../09-interface-sound/SKILL.md) · [All levels](../../README.md) · [11-audit →](../11-audit/SKILL.md)

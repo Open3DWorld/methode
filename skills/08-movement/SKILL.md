@@ -33,6 +33,6 @@ Routes are computed in the streets (A* on a 2 m grid, walls widened by 0.75 m, c
 For vehicles or falling objects, look at Rapier: we only tested it separately.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 07-models](../07-models/SKILL.md) · [All levels](../../README.md) · [09-interface-sound →](../09-interface-sound/SKILL.md)

@@ -45,6 +45,6 @@ Une plaque crème est apparue au sol d'une rue étroite. Première hypothèse : 
 - Un chiffre sans dire comment il a été mesuré.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [Tous les niveaux](../../README.fr.md) · [01-map →](../01-map/SKILL.fr.md)

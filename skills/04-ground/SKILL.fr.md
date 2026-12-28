@@ -49,6 +49,6 @@ Ces scripts sont propres à Montpellier et ne sont pas fournis ; ce sont les rè
 Le sol empile plusieurs couches (terrain, chaussée, marquages). Les masquer une à une avant de toucher au shader.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [← 03-facades](../03-facades/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [05-light →](../05-light/SKILL.fr.md)

@@ -30,6 +30,6 @@ Render the scenes offline (`OfflineAudioContext`) and check levels (about −30 
 - A slow oscillator plugged into a parameter **adds** to its value: its depth is an absolute amplitude. One of ours made the air bed seven times too loud.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 08-movement](../08-movement/SKILL.md) · [All levels](../../README.md) · [10-performance →](../10-performance/SKILL.md)

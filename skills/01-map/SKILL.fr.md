@@ -83,6 +83,6 @@ Le même endroit à Sète. Notez la date de chaque source et décidez laquelle l
 - Une grille de fenêtres posée partout donne des fenêtres à un arc de triomphe : traiter les monuments à part.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [← 00-method](../00-method/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [02-volumes →](../02-volumes/SKILL.fr.md)

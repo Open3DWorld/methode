@@ -34,6 +34,6 @@ Sa réponse est un avis : sur des planches réduites il rate les détails fins. 
 L'audit prouve la stabilité, pas la ressemblance. Pour la ressemblance, mettre le rendu et les photos de référence côte à côte, et dire ce qui est mesuré, observé, estimé ou inventé.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [← 10-performance](../10-performance/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [12-live-data →](../12-live-data/SKILL.fr.md)

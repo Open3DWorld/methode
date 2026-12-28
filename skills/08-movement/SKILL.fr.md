@@ -33,6 +33,6 @@ Les itinéraires sont calculés dans les rues (A* sur une grille de 2 m, murs é
 Pour des véhicules ou des objets qui tombent, regarder Rapier : nous ne l'avons que testé à part.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [← 07-models](../07-models/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [09-interface-sound →](../09-interface-sound/SKILL.fr.md)

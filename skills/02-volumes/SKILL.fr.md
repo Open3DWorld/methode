@@ -36,6 +36,6 @@ Recopier le relevé donne des bords en escalier, des dalles coupées et des zigz
 Regarder une vue plongeante et une vue oblique rapprochée à côté des photos. Une copie fidèle du bruit est un défaut.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [← 01-map](../01-map/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [03-facades →](../03-facades/SKILL.fr.md)

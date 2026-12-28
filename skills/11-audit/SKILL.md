@@ -34,6 +34,6 @@ Treat its answer as an opinion: on reduced boards it misses fine details. Give i
 The audit proves stability, not likeness. For likeness, put your render and reference photos side by side, and label what is measured, observed, estimated or invented.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 10-performance](../10-performance/SKILL.md) · [All levels](../../README.md) · [12-live-data →](../12-live-data/SKILL.md)

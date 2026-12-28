@@ -77,6 +77,6 @@ Colours use the glTF extension `KHR_materials_variants`. We checked it by reload
 [Road signs](https://github.com/Open3DWorld/signalisation-france) · [Street](https://github.com/Open3DWorld/rue-francaise) · [Transit](https://github.com/Open3DWorld/transports-france) · [Vegetation](https://github.com/Open3DWorld/vegetation-sud)
 
 ---
-*Cars in the picture: "Nouvelle Peugeot 208 - lowpoly" by [GrunyStudio](https://sketchfab.com/3d-models/3d4a1578573645de9a2915e93b7edcf7) and "Peugeot 3008" by [David_Holiday](https://sketchfab.com/3d-models/3e5e14fdb1f94f25a5b572caf518f55d), CC BY 4.0, modified. Trams © Enzo Valvasori. Pictures are not covered by the MIT licence.*
+*Cars in the picture: "Nouvelle Peugeot 208 - lowpoly" by [GrunyStudio](https://sketchfab.com/3d-models/3d4a1578573645de9a2915e93b7edcf7) and "Peugeot 3008" by [David_Holiday](https://sketchfab.com/3d-models/3e5e14fdb1f94f25a5b572caf518f55d), CC BY 4.0, modified. Trams © OpenWorldFrance. Pictures are not covered by the MIT licence.*
 
 [← 12-live-data](../12-live-data/SKILL.md) · [All levels](../../README.md)

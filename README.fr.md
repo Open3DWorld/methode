@@ -65,4 +65,4 @@ Pour connecter votre carte aux autres : [Standard OpenWorld](https://github.com/
 
 ## Images
 
-Captures de Montpellier en Pocket 3D, © Enzo Valvasori, **non couvertes par la licence MIT**. Données montrées : © IGN (Licence Ouverte 2.0), © les contributeurs OpenStreetMap (ODbL), Montpellier Méditerranée Métropole (ODbL) ; arbres 3D de PlantCatalog et d'autres auteurs (CC BY 4.0).
+Captures de Montpellier en Pocket 3D, © OpenWorldFrance, **non couvertes par la licence MIT**. Données montrées : © IGN (Licence Ouverte 2.0), © les contributeurs OpenStreetMap (ODbL), Montpellier Méditerranée Métropole (ODbL) ; arbres 3D de PlantCatalog et d'autres auteurs (CC BY 4.0).

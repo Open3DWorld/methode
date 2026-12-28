@@ -28,6 +28,6 @@ Sans préchauffage, textures et shaders partent tous dans la première image qui
 - Comparer en alternance (A, B, B, A), même caméra, plusieurs passages.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [← 09-interface-sound](../09-interface-sound/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [11-audit →](../11-audit/SKILL.fr.md)

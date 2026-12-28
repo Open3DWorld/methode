@@ -30,6 +30,6 @@ Rendre les scènes hors ligne (`OfflineAudioContext`) et vérifier les niveaux (
 - Un oscillateur lent branché sur un réglage **s'ajoute** à sa valeur : sa profondeur est une amplitude absolue. L'un des nôtres a rendu le fond d'air sept fois trop fort.
 
 ---
-*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © Enzo Valvasori, non couvertes par la licence MIT.*
+*Figures : données © IGN (Licence Ouverte 2.0) ; couches de Montpellier © Montpellier Méditerranée Métropole et TaM (ODbL) ; © les contributeurs OpenStreetMap (ODbL). Captures 3D © OpenWorldFrance, non couvertes par la licence MIT.*
 
 [← 08-movement](../08-movement/SKILL.fr.md) · [Tous les niveaux](../../README.fr.md) · [10-performance →](../10-performance/SKILL.fr.md)

@@ -37,6 +37,6 @@ Coordinates are metres from the south-west corner of your data grid (`e0`, `n0` 
 Real-time shadows cost about 25% of frames per second on foot for us: give users a switch.
 
 ---
-*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © Enzo Valvasori, not covered by the MIT licence.*
+*Figures: data © IGN (Licence Ouverte 2.0); Montpellier layers © Montpellier Méditerranée Métropole and TaM (ODbL); © OpenStreetMap contributors (ODbL). 3D screenshots © OpenWorldFrance, not covered by the MIT licence.*
 
 [← 04-ground](../04-ground/SKILL.md) · [All levels](../../README.md) · [06-water-shaders →](../06-water-shaders/SKILL.md)
