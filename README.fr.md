@@ -29,7 +29,7 @@ Comment les rues, les bâtiments, les arbres et les véhicules sont identifiés,
 2. Donner à son agent (Claude Code, Codex, ou autre) le dossier `skills/`.
 3. Lui dire : « Lis skills/00-method, puis fais le niveau 1 pour ma commune. »
 
-**Le plus rapide pour voir sa commune :** `node outils/demarrer.mjs <code INSEE>` dans le dépôt [openworldfrance](https://github.com/Open3DWorld/openworldfrance) (terrain et bâtiments IGN, licence non commerciale).
+**Le plus rapide pour voir sa commune :** `node tools/start.mjs <code INSEE>` dans [openworld-standard](https://github.com/Open3DWorld/openworld-standard) (terrain et bâtiments IGN, MIT). Documentation : <https://doc.openworldfrance.fr>.
 
 ## L'échelle
 

@@ -28,7 +28,7 @@ How streets, buildings, trees and vehicles are identified, with the rules, the n
 2. Give your agent (Claude Code, Codex or another) the `skills/` folder.
 3. Tell it: "Read skills/00-method, then do level 1 for my town."
 
-**The fastest way to see your town:** `node outils/demarrer.mjs <INSEE code>` in the [openworldfrance](https://github.com/Open3DWorld/openworldfrance) repository (IGN terrain and buildings, non-commercial licence).
+**The fastest way to see your town:** `node tools/start.mjs <INSEE code>` in [openworld-standard](https://github.com/Open3DWorld/openworld-standard) (IGN terrain and buildings, MIT). Documentation: <https://doc.openworldfrance.fr> (French).
 
 ## The ladder
 
